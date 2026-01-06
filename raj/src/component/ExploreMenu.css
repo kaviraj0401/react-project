@@ -1,0 +1,80 @@
+.explore-menu{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+
+.explore-menu-text {
+    max-width: 60%;
+    columns: #808080;
+}
+
+.explore-menu {
+  padding: 40px 0;
+  background: #fff;
+}
+
+.explore-menu h1 {
+  font-size: 28px;
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+.explore-menu-text {
+  color: #666;
+  font-size: 15px;
+  margin-bottom: 25px;
+}
+
+/* Horizontal scroll row */
+.explore-menu-list {
+  display: flex;
+  gap: 30px;
+  overflow-x: auto;
+  padding-bottom: 10px;
+  scrollbar-width: none; /* Firefox */
+}
+
+.explore-menu-list::-webkit-scrollbar {
+  display: none; /* Chrome */
+}
+
+/* Each item */
+.explore-menu-item {
+  flex-shrink: 0;
+  text-align: center;
+  cursor: pointer;
+}
+
+/* Round image */
+.explore-menu-item img {
+  width: 110px;
+  height: 110px;
+  border-radius: 50%;
+  object-fit: cover;
+  transition: all 0.3s ease;
+  border: 3px solid transparent;
+}
+
+/* Hover effect */
+.explore-menu-item:hover img {
+  transform: scale(1.08);
+  border-color: #ff6347; /* tomato color */
+}
+
+/* Text below image */
+.explore-menu-item p {
+  margin-top: 10px;
+  font-size: 14px;
+  font-weight: 500;
+  color: #333;
+}
+
+@media (max-width:1050px) {
+  .explore-menu-text{
+    max-width: 100%;
+    font-size: 14px;
+  }
+  
+}
